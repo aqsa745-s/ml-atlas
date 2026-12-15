@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+  :root {
+  --bg: 20 43 42;
+  --surface: 27 56 54;
+  --line: 53 83 78;
+  --fg: 241 239 230;
+  --muted: 177 195 187;
+  --indigo: 17 100 102;
+  --cyan: 217 176 140;
+  --violet: 255 203 154;
+  --emerald: 209 232 226;
+}
+.dark {
+  --bg: 20 43 42;
+  --surface: 27 56 54;
+  --line: 53 83 78;
+  --fg: 241 239 230;
+  --muted: 177 195 187;
+  --indigo: 17 100 102;
+  --cyan: 217 176 140;
+  --violet: 255 203 154;
+  --emerald: 209 232 226;
+}
+html { scroll-behavior: smooth; }
+body { background: rgb(var(--bg)); color: rgb(var(--fg)); font-family: "Inter Variable",system-ui,sans-serif; -webkit-font-smoothing: antialiased; }
+body::before { content:""; position:fixed; inset:0; z-index:-1; pointer-events:none; background-image:linear-gradient(rgb(var(--line)/.16) 1px,transparent 1px),linear-gradient(90deg,rgb(var(--line)/.16) 1px,transparent 1px); background-size:84px 84px; mask-image:radial-gradient(ellipse 80% 58% at 50% 0%,#000 12%,transparent 88%); -webkit-mask-image:radial-gradient(ellipse 80% 58% at 50% 0%,#000 12%,transparent 88%); }
+.glass { background:rgb(var(--surface)/.78); border:1px solid rgb(var(--line)/.9); backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px); }
+:focus-visible { outline:2px solid rgb(var(--cyan)); outline-offset:3px; border-radius:7px; }
+::selection { background:rgb(var(--cyan)/.28); }
+html[data-reduce-motion="true"] *,html[data-reduce-motion="true"] *::before,html[data-reduce-motion="true"] *::after { animation-duration:.01ms!important; animation-iteration-count:1!important; transition-duration:.01ms!important; scroll-behavior:auto!important; }
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+.skeleton{background:linear-gradient(90deg,rgb(var(--line)/.35),rgb(var(--line)/.75),rgb(var(--line)/.35));background-size:200% 100%;animation:shimmer 1.4s infinite;border-radius:8px}
+@keyframes shimmer{to{background-position:-200% 0}}
+.katex-display{overflow-x:auto;overflow-y:hidden;padding:.25rem 0}
+
+/* ML Atlas signature: deep teal, champagne and soft peach with editorial contrast */
+body { background-color: rgb(var(--bg)); }
+::selection { background: rgba(217,176,140,.28); color: #F1EFE6; }

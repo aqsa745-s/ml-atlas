@@ -1,0 +1,39 @@
+ML ATLAS — PROFESSIONAL LEARNING PLATFORM (LOCAL RUN GUIDE)
+
+1. Extract ML-Atlas-Professional-Platform.zip.
+2. Open the extracted "ml-atlas" folder in Visual Studio Code.
+3. Open Terminal > New Terminal.
+4. Make sure the terminal is inside the ml-atlas project folder.
+5. Install dependencies (internet is required the first time):
+
+   npm install
+
+6. Start the development server:
+
+   npm run dev
+
+7. Open the Local URL printed in the terminal (normally http://localhost:3000).
+
+BEFORE DEPLOYING
+
+1. Stop the development server with Ctrl + C.
+2. Run:
+
+   npm run build
+
+3. Fix any build errors before pushing to GitHub or deploying to Vercel.
+
+WHAT CHANGED
+
+- Repositioned ML Atlas as an independent interactive learning platform.
+- Replaced the old olive/green palette with a professional deep-navy, electric-blue,
+  violet and emerald visual system.
+- Redesigned the homepage, hero, learning journey, topic library and lab discovery area.
+- Updated navigation, footer, metadata, About page and social preview graphic.
+- Preserved the 19 topic library and existing topic workspaces.
+
+BUILD VERIFICATION
+
+The source package has been updated, but a production build could not be run in the
+packaging environment because npm dependency installation did not complete. Run
+npm install and npm run build locally in VS Code before deployment.

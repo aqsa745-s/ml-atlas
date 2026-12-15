@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs><linearGradient id="a" x1="0" x2="1"><stop stop-color="#D9B08C"/><stop offset="1" stop-color="#FFCB9A"/></linearGradient><radialGradient id="b"><stop stop-color="#116466" stop-opacity=".6"/><stop offset="1" stop-color="#142B2A" stop-opacity="0"/></radialGradient></defs>
+  <rect width="1200" height="630" fill="#142B2A"/><circle cx="930" cy="210" r="390" fill="url(#b)"/>
+  <g opacity=".13" stroke="#52716B"><path d="M0 80H1200M0 160H1200M0 240H1200M0 320H1200M0 400H1200M0 480H1200M0 560H1200M80 0V630M160 0V630M240 0V630M320 0V630M400 0V630M480 0V630M560 0V630M640 0V630M720 0V630M800 0V630M880 0V630M960 0V630M1040 0V630M1120 0V630"/></g>
+  <text x="82" y="250" font-family="Inter,Arial,sans-serif" font-size="112" font-weight="750" letter-spacing="-8" fill="#F1EFE6">ML<tspan fill="#D9B08C">/</tspan>ATLAS<tspan fill="#FFCB9A">.</tspan></text>
+  <text x="88" y="330" font-family="Inter,Arial,sans-serif" font-size="38" font-weight="600" fill="#D1E8E2">Understand the mathematics.</text>
+  <text x="88" y="382" font-family="Inter,Arial,sans-serif" font-size="38" font-weight="600" fill="url(#a)">Explore machine intelligence.</text>
+  <text x="90" y="535" font-family="Inter,Arial,sans-serif" font-size="22" letter-spacing="3" fill="#B1C3BB">LEARN · EXPERIMENT · APPLY</text>
+</svg>

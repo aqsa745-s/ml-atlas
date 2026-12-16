@@ -4,19 +4,19 @@
 
 :root, .dark {
   color-scheme: dark;
-  --bg: 20 22 38;
-  --surface: 35 38 58;
-  --line: 82 76 112;
+  --bg: 27 16 27;
+  --surface: 49 31 46;
+  --line: 111 62 83;
   --fg: 245 239 235;
   --muted: 190 190 190;
-  --indigo: 112 91 145;
+  --indigo: 126 54 83;
   --cyan: 218 123 147;
   --violet: 218 123 147;
   --emerald: 218 123 147;
 }
 html { scroll-behavior: smooth; color-scheme: dark; }
-body { background: linear-gradient(135deg, #141626 0%, #202238 48%, #30283f 100%); background-attachment: fixed; color: rgb(var(--fg)); font-family: "Inter Variable",system-ui,sans-serif; -webkit-font-smoothing: antialiased; }
-body::before { content:""; position:fixed; inset:0; z-index:-1; pointer-events:none; background-image:radial-gradient(ellipse at 12% 10%,rgb(var(--cyan)/.16),transparent 34%),radial-gradient(ellipse at 88% 78%,rgb(var(--indigo)/.22),transparent 40%),linear-gradient(rgb(var(--line)/.10) 1px,transparent 1px),linear-gradient(90deg,rgb(var(--line)/.10) 1px,transparent 1px); background-size:84px 84px; mask-image:radial-gradient(ellipse 80% 58% at 50% 0%,#000 12%,transparent 88%); -webkit-mask-image:radial-gradient(ellipse 80% 58% at 50% 0%,#000 12%,transparent 88%); }
+body { background: linear-gradient(125deg, #1b101b 0%, #291522 46%, #3a1d2d 100%); background-attachment: fixed; color: rgb(var(--fg)); font-family: "Inter Variable",system-ui,sans-serif; -webkit-font-smoothing: antialiased; }
+body::before { content:""; position:fixed; inset:0; z-index:-1; pointer-events:none; background-image:radial-gradient(ellipse at 14% 8%,rgb(var(--cyan)/.18),transparent 34%),radial-gradient(ellipse at 88% 78%,rgb(var(--indigo)/.24),transparent 42%),linear-gradient(rgb(var(--line)/.10) 1px,transparent 1px),linear-gradient(90deg,rgb(var(--line)/.10) 1px,transparent 1px); background-size:84px 84px; mask-image:radial-gradient(ellipse 80% 58% at 50% 0%,#000 12%,transparent 88%); -webkit-mask-image:radial-gradient(ellipse 80% 58% at 50% 0%,#000 12%,transparent 88%); }
 .glass { background:rgb(var(--surface)/.78); border:1px solid rgb(var(--line)/.9); backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px); }
 :focus-visible { outline:2px solid rgb(var(--cyan)); outline-offset:3px; border-radius:7px; }
 ::selection { background:rgb(var(--cyan)/.28); color:#F5EFEB; }

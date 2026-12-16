@@ -2,25 +2,25 @@
 @tailwind components;
 @tailwind utilities;
 
-/* ML Atlas — Midnight Slate / Muted Amethyst / Champagne */
+/* ML Atlas — Premium AI Analytics / Deep Charcoal + Violet */
 :root, .dark {
   color-scheme: dark;
-  --bg: 22 20 29;
-  --surface: 38 34 48;
-  --line: 76 68 90;
-  --fg: 246 241 235;
-  --muted: 190 183 197;
-  --indigo: 126 105 153;
-  --cyan: 190 165 207;
-  --violet: 164 139 190;
-  --emerald: 211 184 143;
+  --bg: 15 13 23;
+  --surface: 26 22 38;
+  --line: 62 52 78;
+  --fg: 246 242 250;
+  --muted: 174 166 188;
+  --indigo: 112 82 158;
+  --cyan: 183 143 235;
+  --violet: 222 139 193;
+  --emerald: 230 190 126;
 }
 html { scroll-behavior: smooth; color-scheme: dark; }
-body { background: linear-gradient(132deg, #17151f 0%, #211e2c 48%, #302a3a 100%); background-attachment: fixed; color: rgb(var(--fg)); font-family: "Inter Variable",system-ui,sans-serif; -webkit-font-smoothing: antialiased; }
-body::before { content:""; position:fixed; inset:0; z-index:-1; pointer-events:none; background-image:radial-gradient(ellipse at 12% 8%,rgb(var(--cyan)/.13),transparent 34%),radial-gradient(ellipse at 88% 78%,rgb(var(--indigo)/.19),transparent 42%),linear-gradient(rgb(var(--line)/.08) 1px,transparent 1px),linear-gradient(90deg,rgb(var(--line)/.08) 1px,transparent 1px); background-size:84px 84px; mask-image:radial-gradient(ellipse 80% 58% at 50% 0%,#000 12%,transparent 88%); -webkit-mask-image:radial-gradient(ellipse 80% 58% at 50% 0%,#000 12%,transparent 88%); }
-.glass { background:rgb(var(--surface)/.78); border:1px solid rgb(var(--line)/.9); backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px); }
+body { background: linear-gradient(135deg, #0f0d17 0%, #171321 48%, #211a30 100%); background-attachment: fixed; color: rgb(var(--fg)); font-family: "Inter Variable",system-ui,sans-serif; -webkit-font-smoothing: antialiased; }
+body::before { content:""; position:fixed; inset:0; z-index:-1; pointer-events:none; background-image:radial-gradient(ellipse at 16% 8%,rgb(var(--cyan)/.12),transparent 34%),radial-gradient(ellipse at 88% 72%,rgb(var(--indigo)/.17),transparent 42%),linear-gradient(rgb(var(--line)/.07) 1px,transparent 1px),linear-gradient(90deg,rgb(var(--line)/.07) 1px,transparent 1px); background-size:84px 84px; mask-image:radial-gradient(ellipse 80% 58% at 50% 0%,#000 12%,transparent 88%); -webkit-mask-image:radial-gradient(ellipse 80% 58% at 50% 0%,#000 12%,transparent 88%); }
+.glass { background:rgb(var(--surface)/.82); border:1px solid rgb(var(--line)/.9); backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px); }
 :focus-visible { outline:2px solid rgb(var(--emerald)); outline-offset:3px; border-radius:7px; }
-::selection { background:rgb(var(--violet)/.32); color:#F6F1EB; }
+::selection { background:rgb(var(--violet)/.32); color:#F6F2FA; }
 html[data-reduce-motion="true"] *,html[data-reduce-motion="true"] *::before,html[data-reduce-motion="true"] *::after { animation-duration:.01ms!important; animation-iteration-count:1!important; transition-duration:.01ms!important; scroll-behavior:auto!important; }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 .skeleton{background:linear-gradient(90deg,rgb(var(--line)/.35),rgb(var(--line)/.75),rgb(var(--line)/.35));background-size:200% 100%;animation:shimmer 1.4s infinite;border-radius:8px}

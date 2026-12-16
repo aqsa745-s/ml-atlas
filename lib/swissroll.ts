@@ -27,10 +27,10 @@ export function makeSwissRoll(n: number, seed = 7) {
   return { roll, flat, param };
 }
 
-/** Colour-blind-safe sequential ramp (viridis anchors). */
+/** Berry-rose sequential ramp for the ML Atlas visual identity. */
 const STOPS: [number, number, number][] = [
-  [0.267, 0.005, 0.329], [0.231, 0.322, 0.546], [0.128, 0.567, 0.551],
-  [0.369, 0.789, 0.383], [0.993, 0.906, 0.144],
+  [0.20, 0.08, 0.18], [0.39, 0.15, 0.29], [0.62, 0.27, 0.42],
+  [0.85, 0.48, 0.58], [0.96, 0.78, 0.82],
 ];
 export function viridis(u: number): [number, number, number] {
   const x = Math.min(Math.max(u, 0), 1) * (STOPS.length - 1);

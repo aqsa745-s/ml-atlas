@@ -44,7 +44,7 @@ export default function TopicPage({ params }: { params: { slug: string } }) {
     { id:"concept", title:"Interactive Concept Explorer", body:<ConceptExplorer slug={t.slug} title={t.title} concept={d.concept}/> },
     { id:"viz-2d", title:"2D Visualization", body:<Algorithm2D slug={t.slug} title={t.title}/> },
     { id:"viz-3d", title:"3D Visualization", body:<Algorithm3D slug={t.slug} title={t.title}/> },
-    { id:"artifacts", title:"Digital Artifacts", body:{t.slug==="random-forests"?<div className="space-y-3">
+    { id:"artifacts", title:"Digital Artifacts", body:t.slug==="random-forests"?<div className="space-y-3">
       <p className="max-w-3xl text-sm leading-7 text-muted">Five real-world, customer-oriented product concepts where Random Forest can support business decisions. These are product concepts, not claims of existing deployments or verified customers.</p>
       {[
         {name:"Inventory Risk Intelligence",detail:"For retailers — identify potential stock shortages and overstock using product, sales and inventory data."},

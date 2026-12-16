@@ -44,7 +44,20 @@ export default function TopicPage({ params }: { params: { slug: string } }) {
     { id:"concept", title:"Interactive Concept Explorer", body:<ConceptExplorer slug={t.slug} title={t.title} concept={d.concept}/> },
     { id:"viz-2d", title:"2D Visualization", body:<Algorithm2D slug={t.slug} title={t.title}/> },
     { id:"viz-3d", title:"3D Visualization", body:<Algorithm3D slug={t.slug} title={t.title}/> },
-    { id:"artifacts", title:"Digital Artifacts", body:<ArtifactGallery artifacts={d.artifacts} topicTitle={t.title}/> },
+    { id:"artifacts", title:"Digital Artifacts", body:{t.slug==="random-forests"?<div className="space-y-3">
+      <p className="max-w-3xl text-sm leading-7 text-muted">Five real-world, customer-oriented product concepts where Random Forest can support business decisions. These are product concepts, not claims of existing deployments or verified customers.</p>
+      {[
+        {name:"Inventory Risk Intelligence",detail:"For retailers — identify potential stock shortages and overstock using product, sales and inventory data."},
+        {name:"Credit Risk Assessment",detail:"For financial institutions — assess loan-applicant default risk from permitted applicant and repayment data, with human review."},
+        {name:"Predictive Maintenance",detail:"For factories — estimate machine-failure risk from sensor and maintenance-history data to help plan inspections."},
+        {name:"Customer Churn Intelligence",detail:"For companies — predict which customers may leave and help teams prioritize retention outreach."},
+        {name:"Fraud Detection Platform",detail:"For financial businesses — flag suspicious transactions for investigation using transaction patterns and verified labels."}
+      ].map((item,i)=><article key={item.name} className="rounded-xl border border-line bg-surface/55 p-5">
+        <p className="font-mono text-[10px] uppercase tracking-wider text-cyan">DIGITAL PRODUCT 0{i+1}</p>
+        <h3 className="mt-2 text-base font-semibold">{item.name}</h3>
+        <p className="mt-2 text-sm leading-6 text-muted">{item.detail}</p>
+      </article>)}
+    </div>:<ArtifactGallery artifacts={d.artifacts} topicTitle={t.title}/>}  },
     { id:"simulation", title:"Simulation & Live Calculation", body:<LiveCalculationLab slug={t.slug} title={t.title}/> },
     { id:"what-if", title:"What-if Analysis", body:<WhatIfLab slug={t.slug} title={t.title} scenario={d.whatIf}/> },
     { id:"python", title:"Python Implementation", body:<div className="space-y-4"><div className="rounded-xl border border-line p-4"><p className="text-sm leading-6 text-muted">The following implementation uses Python and scikit-learn. Check the comments for the input schema, training step and output. Replace sample data with a documented dataset before using the model for a real task.</p></div><CodeBlock code={c.python} language="python"/><div className="rounded-xl border border-[#D9B08C]/20 bg-[#D9B08C]/5 p-4"><p className="text-xs font-semibold uppercase tracking-wider text-[#D9B08C]">Implementation check</p><p className="mt-2 text-sm leading-6 text-muted">For a real experiment, define X and y from the selected dataset, split before fitting preprocessing, set a reproducible random seed where relevant and evaluate on unseen records. Do not report a result from code that has not been run.</p></div></div> },

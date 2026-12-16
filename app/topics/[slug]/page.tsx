@@ -57,7 +57,7 @@ export default function TopicPage({ params }: { params: { slug: string } }) {
         <h3 className="mt-2 text-base font-semibold">{item.name}</h3>
         <p className="mt-2 text-sm leading-6 text-muted">{item.detail}</p>
       </article>)}
-    </div>:<ArtifactGallery artifacts={d.artifacts} topicTitle={t.title}/>}  },
+    </div>:<ArtifactGallery artifacts={d.artifacts} topicTitle={t.title}/>  },
     { id:"simulation", title:"Simulation & Live Calculation", body:<LiveCalculationLab slug={t.slug} title={t.title}/> },
     { id:"what-if", title:"What-if Analysis", body:<WhatIfLab slug={t.slug} title={t.title} scenario={d.whatIf}/> },
     { id:"python", title:"Python Implementation", body:<div className="space-y-4"><div className="rounded-xl border border-line p-4"><p className="text-sm leading-6 text-muted">The following implementation uses Python and scikit-learn. Check the comments for the input schema, training step and output. Replace sample data with a documented dataset before using the model for a real task.</p></div><CodeBlock code={c.python} language="python"/><div className="rounded-xl border border-[#D9B08C]/20 bg-[#D9B08C]/5 p-4"><p className="text-xs font-semibold uppercase tracking-wider text-[#D9B08C]">Implementation check</p><p className="mt-2 text-sm leading-6 text-muted">For a real experiment, define X and y from the selected dataset, split before fitting preprocessing, set a reproducible random seed where relevant and evaluate on unseen records. Do not report a result from code that has not been run.</p></div></div> },

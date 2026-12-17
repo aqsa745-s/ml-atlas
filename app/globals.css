@@ -2,20 +2,26 @@
 @tailwind components;
 @tailwind utilities;
 
-/* ML Atlas — Deep Teal + Arctic Mist design system */
+/* ML Atlas — Midnight Plum / Orchid / Champagne design system */
 :root, .dark {
   color-scheme: dark;
-  --bg: 16 25 27; --surface: 25 40 42; --line: 44 65 66;
-  --fg: 226 238 238; --muted: 164 185 184;
-  --indigo: 40 109 112; --cyan: 117 191 192; --violet: 76 150 150;
-  --emerald: 120 184 154; --ember: 40 109 112; --amber: 117 191 192; --coral: 76 150 150;
+  --bg: 23 19 33; --surface: 38 30 52; --line: 81 67 95;
+  --fg: 245 239 250; --muted: 201 189 213;
+  --indigo: 185 135 232; --cyan: 233 166 201; --violet: 140 104 181;
+  --emerald: 185 135 232; --ember: 140 104 181; --amber: 232 197 140; --coral: 233 166 201;
 }
-html { scroll-behavior: smooth; color-scheme: dark; background: #10191B; }
-body { background: linear-gradient(135deg,#10191B 0%,#142326 52%,#19282A 100%); background-attachment:fixed; color:rgb(var(--fg)); font-family:"Inter Variable",system-ui,sans-serif; -webkit-font-smoothing:antialiased; }
-body::before { content:""; position:fixed; inset:0; z-index:-1; pointer-events:none; background-image:radial-gradient(ellipse at 14% 8%,rgb(var(--indigo)/.20),transparent 34%),radial-gradient(ellipse at 88% 76%,rgb(var(--cyan)/.10),transparent 42%),linear-gradient(rgb(var(--line)/.075) 1px,transparent 1px),linear-gradient(90deg,rgb(var(--line)/.075) 1px,transparent 1px); background-size:84px 84px; mask-image:radial-gradient(ellipse 80% 58% at 50% 0%,#000 12%,transparent 88%); -webkit-mask-image:radial-gradient(ellipse 80% 58% at 50% 0%,#000 12%,transparent 88%); }
+html { scroll-behavior: smooth; color-scheme: dark; background: #171321; }
+body { background: linear-gradient(135deg,#171321 0%,#21192D 54%,#30243D 100%); background-attachment:fixed; color:rgb(var(--fg)); font-family:"Inter Variable",system-ui,sans-serif; -webkit-font-smoothing:antialiased; }
+body::before { content:""; position:fixed; inset:0; z-index:-1; pointer-events:none; background-image:radial-gradient(ellipse at 14% 8%,rgb(var(--indigo)/.19),transparent 34%),radial-gradient(ellipse at 88% 76%,rgb(var(--cyan)/.10),transparent 42%),linear-gradient(rgb(var(--line)/.075) 1px,transparent 1px),linear-gradient(90deg,rgb(var(--line)/.075) 1px,transparent 1px); background-size:84px 84px; mask-image:radial-gradient(ellipse 80% 58% at 50% 0%,#000 12%,transparent 88%); -webkit-mask-image:radial-gradient(ellipse 80% 58% at 50% 0%,#000 12%,transparent 88%); }
 .glass { background:rgb(var(--surface)/.84); border:1px solid rgb(var(--line)/.9); backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px); }
+/* Light editorial pages contrast with the dark interactive workspaces. */
+.atlas-light-page { --bg: 247 243 249; --surface: 255 252 255; --line: 222 211 231; --fg: 40 32 48; --muted: 112 99 120; --indigo: 140 104 181; --cyan: 173 103 151; --violet: 140 104 181; --emerald: 140 104 181; --ember: 140 104 181; --amber: 171 124 67; --coral: 173 103 151; color-scheme:light; color:rgb(40 32 48); background:linear-gradient(145deg,#F8F4FA 0%,#F0EAF5 56%,#FBF6F7 100%); }
+.atlas-light-page .glass { background:rgb(255 252 255 / .88); border-color:#DED3E7; }
+.atlas-light-page .atlas-dark-panel { --bg:23 19 33; --surface:38 30 52; --line:81 67 95; --fg:245 239 250; --muted:201 189 213; color:#F5EFFA; color-scheme:dark; background:linear-gradient(135deg,#171321,#30243D); }
+.atlas-topic-page { background:linear-gradient(145deg,#F8F4FA 0%,#F1EBF5 55%,#FBF6F7 100%); color:#282030; }
+.atlas-topic-page .atlas-algorithm-workspace { --bg:23 19 33; --surface:38 30 52; --line:81 67 95; --fg:245 239 250; --muted:201 189 213; --indigo:185 135 232; --cyan:233 166 201; --violet:140 104 181; --emerald:185 135 232; --ember:140 104 181; --amber:232 197 140; --coral:233 166 201; color:#F5EFFA; }
 :focus-visible { outline:2px solid rgb(var(--cyan)); outline-offset:3px; border-radius:7px; }
-::selection { background:rgb(var(--indigo)/.42); color:#F2FAFA; }
+::selection { background:rgb(var(--indigo)/.42); color:#FFF9FF; }
 html[data-reduce-motion="true"] *,html[data-reduce-motion="true"] *::before,html[data-reduce-motion="true"] *::after { animation-duration:.01ms!important; animation-iteration-count:1!important; transition-duration:.01ms!important; scroll-behavior:auto!important; }
 @media (prefers-reduced-motion:reduce) { *,*::before,*::after { animation-duration:.01ms!important; animation-iteration-count:1!important; transition-duration:.01ms!important; scroll-behavior:auto!important; } }
 .skeleton { background:linear-gradient(90deg,rgb(var(--line)/.35),rgb(var(--line)/.75),rgb(var(--line)/.35)); background-size:200% 100%; animation:shimmer 1.4s infinite; border-radius:8px; }

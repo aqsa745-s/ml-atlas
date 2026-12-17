@@ -3,10 +3,10 @@ import { Canvas } from "@react-three/fiber";
 import { Html, Line, OrbitControls } from "@react-three/drei";
 import { Suspense } from "react";
 
-/** Labelled axes use the platform's berry, rose and plum accent palette. */
+/** Labelled axes use the platform's ember, amber and coral accent palette. */
 export function AxesLabelled({ size = 3, labels = ["x", "y", "z"] }: { size?: number; labels?: [string, string, string] }) {
   const axes: [string, [number, number, number]][] = [
-    ["#DA7B93", [size, 0, 0]], ["#E9A6B7", [0, size, 0]], ["#B86A89", [0, 0, size]],
+    ["#E8754A", [size, 0, 0]], ["#F2B36D", [0, size, 0]], ["#D98062", [0, 0, size]],
   ];
   return (
     <group>

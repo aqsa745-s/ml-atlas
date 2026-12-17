@@ -15,13 +15,16 @@ const config: Config = {
         cyan: "rgb(var(--cyan) / <alpha-value>)",
         violet: "rgb(var(--violet) / <alpha-value>)",
         emerald: "rgb(var(--emerald) / <alpha-value>)",
+        ember: "rgb(var(--ember) / <alpha-value>)",
+        amber: "rgb(var(--amber) / <alpha-value>)",
+        coral: "rgb(var(--coral) / <alpha-value>)",
       },
       fontFamily: {
         sans: ["'Inter Variable'", "system-ui", "sans-serif"],
         mono: ["'JetBrains Mono Variable'", "ui-monospace", "monospace"],
       },
       boxShadow: {
-        glow: "0 0 42px -10px rgb(var(--cyan) / 0.28)",
+        glow: "0 0 42px -10px rgb(var(--ember) / 0.24)",
       },
     },
   },

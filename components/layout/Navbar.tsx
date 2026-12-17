@@ -68,7 +68,7 @@ export default function Navbar() {
               )}
             </li>
           ))}
-          <li><Link href="/artifacts" className="inline-flex h-9 items-center rounded-lg border border-[#F2B36D]/35 bg-[#F2B36D]/[.09] px-3 text-sm font-semibold text-[#F2B36D] transition hover:border-[#F2B36D]/70 hover:bg-[#F2B36D]/15">Digital Artifacts <span className="ml-1 text-[10px]">↗</span></Link></li>
+          <li><Link href="/artifacts" className="inline-flex h-9 items-center rounded-lg border border-[#75BFC0]/35 bg-[#75BFC0]/[.09] px-3 text-sm font-semibold text-[#75BFC0] transition hover:border-[#75BFC0]/70 hover:bg-[#75BFC0]/15">Digital Artifacts <span className="ml-1 text-[10px]">↗</span></Link></li>
         </ul>
 
         <div className="ml-auto flex items-center gap-2">
@@ -90,7 +90,7 @@ export default function Navbar() {
 
       {mobile && (
         <div className="max-h-[75vh] overflow-y-auto border-t border-line/70 bg-bg px-4 py-3 lg:hidden">
-          <Link href="/artifacts" className="mb-3 block rounded-lg border border-[#F2B36D]/35 bg-[#F2B36D]/[.09] px-3 py-2 text-sm font-semibold text-[#F2B36D]">Digital Artifacts ↗</Link>
+          <Link href="/artifacts" className="mb-3 block rounded-lg border border-[#75BFC0]/35 bg-[#75BFC0]/[.09] px-3 py-2 text-sm font-semibold text-[#75BFC0]">Digital Artifacts ↗</Link>
           {NAV.map((g) => (
             <details key={g.label} className="border-b border-line/50 py-2">
               <summary className="cursor-pointer py-1 text-sm font-medium">{g.label}</summary>

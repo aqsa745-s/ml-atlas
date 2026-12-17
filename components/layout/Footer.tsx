@@ -3,7 +3,7 @@ import { ArrowUpRight, Github, Linkedin, Orbit, ExternalLink } from "lucide-reac
 import { SITE } from "@/lib/site";
 
 export default function Footer() {
-  return <footer className="mt-24 border-t border-line/70 bg-[#141F21]">
+  return <footer className="mt-24 border-t border-line/70 bg-[#21192D]">
     <div className="mx-auto grid max-w-[1500px] gap-9 px-4 py-14 sm:px-6 md:grid-cols-[1.25fr_1fr_1fr] xl:px-10">
       <div><Link href="/" className="inline-flex items-center gap-2 font-semibold tracking-tight text-fg"><Orbit size={19} className="text-cyan"/> {SITE.name}</Link><p className="mt-3 max-w-sm text-sm leading-6 text-muted">{SITE.tagline}. A space to learn, experiment and turn mathematical ideas into practical machine-learning understanding.</p><p className="mt-6 text-xs font-mono uppercase tracking-[.18em] text-[#B987E8]">About the creator</p><p className="mt-2 font-semibold text-fg">{SITE.creator}</p><p className="text-sm text-muted">{SITE.creatorRole}</p></div>
       <div><p className="text-xs font-semibold uppercase tracking-[.16em] text-muted">Explore</p><div className="mt-4 grid gap-3 text-sm"><Link href="/foundations" className="hover:text-cyan">Learning library</Link><Link href="/simulations" className="hover:text-cyan">Interactive labs</Link><Link href="/datasets" className="hover:text-cyan">Dataset explorer</Link><Link href="/artifacts" className="font-semibold text-cyan">Digital Artifacts</Link></div></div>

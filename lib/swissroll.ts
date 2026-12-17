@@ -27,10 +27,10 @@ export function makeSwissRoll(n: number, seed = 7) {
   return { roll, flat, param };
 }
 
-/** Warm ember-to-champagne sequential ramp for the ML Atlas visual identity. */
+/** Deep teal-to-arctic sequential ramp for the ML Atlas visual identity. */
 const STOPS: [number, number, number][] = [
-  [0.24, 0.09, 0.06], [0.52, 0.17, 0.09], [0.78, 0.31, 0.14],
-  [0.91, 0.53, 0.25], [0.98, 0.82, 0.58],
+  [0.04, 0.16, 0.17], [0.08, 0.31, 0.32], [0.16, 0.48, 0.49],
+  [0.39, 0.68, 0.69], [0.78, 0.91, 0.91],
 ];
 export function viridis(u: number): [number, number, number] {
   const x = Math.min(Math.max(u, 0), 1) * (STOPS.length - 1);

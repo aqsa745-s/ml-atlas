@@ -6,7 +6,7 @@ import { Suspense } from "react";
 /** Labelled axes use the platform's ember, amber and coral accent palette. */
 export function AxesLabelled({ size = 3, labels = ["x", "y", "z"] }: { size?: number; labels?: [string, string, string] }) {
   const axes: [string, [number, number, number]][] = [
-    ["#286D70", [size, 0, 0]], ["#75BFC0", [0, size, 0]], ["#4C9696", [0, 0, size]],
+    ["#B987E8", [size, 0, 0]], ["#E9A6C9", [0, size, 0]], ["#8C68B5", [0, 0, size]],
   ];
   return (
     <group>

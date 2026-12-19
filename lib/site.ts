@@ -7,5 +7,5 @@ export const SITE = {
   portfolio: "https://aqsa-shaheen-portfolio.vercel.app/",
   linkedin: "https://www.linkedin.com/in/aqsa-shaheen-9600b03b6/",
   creator: "Aqsa Shaheen",
-  creatorRole: "Data Analyst | Data Scientist",
+  creatorRole: "Mathematical Computing | Machine Learning",
 };

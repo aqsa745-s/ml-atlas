@@ -3,7 +3,6 @@ export interface Counter { key: string; label: string; built: number; target: nu
 export const COUNTERS: Counter[] = [
   { key: "viz2d", label: "2D topic visualizations", built: 19, target: 19 },
   { key: "viz3d", label: "3D topic visualizations", built: 19, target: 19 },
-  { key: "anim", label: "Dedicated reversible animations", built: 0, target: 8 },
   { key: "sim", label: "Live calculation labs", built: 19, target: 19 },
   { key: "whatif", label: "What-if interpretation labs", built: 19, target: 19 },
   { key: "artifacts", label: "Functional artifact workspaces", built: 95, target: 95 },

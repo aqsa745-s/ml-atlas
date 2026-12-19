@@ -1,5 +1,5 @@
 "use client";
-import { useMemo, useRef } from "react";
+import { useMemo, useRef, type ReactNode } from "react";
 import { Canvas, useFrame } from "@react-three/fiber";
 import { Line, OrbitControls } from "@react-three/drei";
 import type { Group, Mesh } from "three";
@@ -14,7 +14,7 @@ const C = {
   white: "#E8F1FF",
 };
 
-function MotionGroup({ children, speed = 0.16 }: { children: React.ReactNode; speed?: number }) {
+function MotionGroup({ children, speed = 0.16 }: { children: ReactNode; speed?: number }) {
   const ref = useRef<Group>(null);
   useFrame((state, delta) => {
     if (!ref.current) return;

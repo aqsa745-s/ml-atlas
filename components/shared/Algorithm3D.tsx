@@ -1,8 +1,29 @@
 "use client";
 import dynamic from "next/dynamic";
-import { useState } from "react";
-const Algorithm3DScene=dynamic(()=>import("./Algorithm3DScene"),{ssr:false,loading:()=> <div className="grid h-full place-items-center text-xs text-muted">Preparing interactive 3D scene…</div>});
-export default function Algorithm3D({slug,title}:{slug:string;title:string}){
- const [spread,setSpread]=useState(1);
- return <div className="space-y-4 rounded-2xl border border-line bg-surface/50 p-4 sm:p-5"><div><p className="font-mono text-[10px] uppercase tracking-[.2em] text-violet">04 / 3D concept visualization</p><h3 className="mt-1 text-lg font-semibold">{title}: three-dimensional feature space</h3><p className="mt-1 text-sm text-muted">Drag to rotate · scroll to zoom · right-drag to pan. The axes represent two features and a score, depth or latent dimension.</p></div><div className="h-[390px] overflow-hidden rounded-xl border border-line bg-[#142B2A]"><Algorithm3DScene slug={slug} spread={spread}/></div><div className="flex flex-wrap gap-4 text-[10px] text-muted"><span><i className="mr-1 inline-block h-2 w-2 rounded-full bg-cyan"/> Group A</span><span><i className="mr-1 inline-block h-2 w-2 rounded-full bg-violet"/> Group B</span><span><i className="mr-1 inline-block h-2 w-2 rounded-full bg-[#D9B08C]"/> Group C</span><span><i className="mr-1 inline-block h-2 w-2 rounded-full bg-[#D9B08C]"/> Decision surface</span></div><label className="block text-xs text-muted">Feature-space spread <strong className="ml-2 font-mono text-violet">{spread.toFixed(1)}×</strong><input type="range" min="0.5" max="2" step="0.1" value={spread} onChange={e=>setSpread(Number(e.target.value))} className="mt-2 w-full accent-violet"/></label><p className="text-xs leading-5 text-muted">Generated demonstration points make the geometry explorable. A dataset-backed experiment should replace these points when the learner loads real data.</p></div>;
+
+const Algorithm3DScene = dynamic(() => import("./Algorithm3DScene"), {
+  ssr: false,
+  loading: () => <div className="grid h-full place-items-center text-xs text-muted">Preparing animated 3D scene…</div>,
+});
+
+export default function Algorithm3D({ slug, title }: { slug: string; title: string }) {
+  return (
+    <div className="space-y-4 rounded-2xl border border-line bg-surface/50 p-4 sm:p-5">
+      <div>
+        <p className="font-mono text-[10px] uppercase tracking-[.2em] text-violet">04 / interactive 3D experience</p>
+        <h3 className="mt-1 text-lg font-semibold">{title}: 3D concept model</h3>
+        <p className="mt-1 text-sm text-muted">Each topic now has its own 3D representation with subtle motion. Drag to rotate, scroll to zoom and right-drag to pan.</p>
+      </div>
+      <div className="h-[390px] overflow-hidden rounded-xl border border-line bg-[#111827]">
+        <Algorithm3DScene slug={slug} />
+      </div>
+      <div className="flex flex-wrap items-center gap-3 text-[10px] text-muted">
+        <span className="inline-flex items-center gap-1.5"><i className="h-2 w-2 rounded-full bg-[#62D7E8]" /> Data / structure</span>
+        <span className="inline-flex items-center gap-1.5"><i className="h-2 w-2 rounded-full bg-[#A78BFA]" /> Model / geometry</span>
+        <span className="inline-flex items-center gap-1.5"><i className="h-2 w-2 rounded-full bg-[#F6B96B]" /> Key points</span>
+        <span className="ml-auto rounded-full border border-line px-2.5 py-1">Auto-motion · Orbit controls</span>
+      </div>
+      <p className="text-xs leading-5 text-muted">Illustrative 3D visualization for understanding the concept. Rotate the scene to inspect it from different angles.</p>
+    </div>
+  );
 }

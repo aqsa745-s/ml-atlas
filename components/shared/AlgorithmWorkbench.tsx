@@ -32,8 +32,8 @@ function calculate(slug:string,v:Record<string,number>) {
   switch(slug) {
     case "knn": {
       const ds=[0.42,0.68,0.91,1.12,1.34,1.58,1.76,2.02,2.2,2.48,2.7,2.95,3.1,3.4,3.7];
-      const chosen=ds.slice(0,v.k); const score=chosen.reduce((s,d)=>s+(d<1.6?1:0),0)/v.k;
-      return {primary:score>=.5?"Class A":"Class B",secondary:`Nearest ${v.k} neighbours; ${Math.round(score*100)}% vote for Class A`,detail:`Distances used: ${chosen.map(x=>x.toFixed(2)).join(", ")}. ${v.metric===2?"Distance-weighted voting gives closer points more influence.":"Each neighbour receives one equal vote."}`};
+      const chosen=ds.slice(0,v.k); const weights=chosen.map(d=>v.metric===2?1/Math.max(d,0.01):1); const positive=chosen.reduce((s,d,i)=>s+(d<1.6?weights[i]:0),0); const score=positive/weights.reduce((a,b)=>a+b,0);
+      return {primary:score>=.5?"Class A":"Class B",secondary:`Nearest ${v.k} neighbours; ${Math.round(score*100)}% vote for Class A`,detail:`Distances used: ${chosen.map(x=>x.toFixed(2)).join(", ")}. ${v.metric===2?"Inverse-distance weights are used, so closer points have more influence.":"Each neighbour receives one equal vote."}`};
     }
     case "k-means": {
       const actual=Math.min(v.k,6); const inertia=(1000/(actual*1.7))*(1+1/(v.iterations*.7));

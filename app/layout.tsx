@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   openGraph: { title: SITE.name, description: SITE.tagline, type: "website", images: ["/og.svg"] },
   icons: { icon: "/favicon.svg" },
 };
-export const viewport: Viewport = { themeColor: "#F7F9FC" };
+export const viewport: Viewport = { themeColor: "#F8F6F0" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
